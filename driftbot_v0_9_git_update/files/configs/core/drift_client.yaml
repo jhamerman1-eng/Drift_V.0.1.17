@@ -1,0 +1,6 @@
+# Drift Client Config (v0.9)
+rpc_url: ${DRIFT_RPC_URL}
+ws_url: ${DRIFT_WS_URL}
+wallet_path: ${WALLET_PATH}
+market: ${DEFAULT_MARKET}
+env: ${ENV:testnet}  # testnet|mainnet
